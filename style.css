@@ -1,0 +1,369 @@
+/* Definições de Cores e Fontes Globais */
+:root {
+    --primary-color: #3f51b5; /* Azul Intenso */
+    --secondary-color: #ffc107; /* Amarelo Vibrante para CTA */
+    --text-dark: #333;
+    --text-light: #fff;
+    --bg-gray: #f9f9f9;
+    --font-heading: 'Playfair Display', serif;
+    --font-body: 'Roboto', sans-serif;
+}
+
+/* Reset e Base */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: var(--font-body);
+    line-height: 1.6;
+    background-color: var(--bg-gray);
+    color: var(--text-dark);
+}
+
+/* --- SEÇÃO PRINCIPAL (FLEXBOX PARA COLUNAS) --- */
+.lead-section {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    padding: 50px 20px;
+    background: linear-gradient(135deg, var(--primary-color) 0%, #1a237e 100%); /* Fundo Gradiente */
+    color: var(--text-light);
+}
+
+.content-container {
+    display: flex;
+    max-width: 1200px;
+    width: 100%;
+    margin: 0 auto;
+    gap: 40px;
+    align-items: center;
+}
+
+/* Coluna de Vendas (Esquerda) */
+.left-column {
+    flex: 1;
+    text-align: left;
+    padding: 20px;
+}
+
+.tagline {
+    font-size: 1rem;
+    color: var(--secondary-color);
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+.main-title {
+    font-family: var(--font-heading);
+    font-size: clamp(2.5rem, 6vw, 4rem);
+    margin-bottom: 15px;
+    line-height: 1.1;
+}
+
+.sub-title {
+    font-size: clamp(1.2rem, 3vw, 1.8rem);
+    font-weight: 400;
+    margin-bottom: 30px;
+    opacity: 0.9;
+}
+
+.benefit-list {
+    list-style: none;
+    text-align: left;
+    margin-bottom: 20px;
+}
+
+.benefit-list li {
+    font-size: 1.1rem;
+    margin-bottom: 10px;
+}
+
+.benefit-list i {
+    color: var(--secondary-color);
+    margin-right: 10px;
+}
+
+.social-proof {
+    margin-top: 30px;
+    font-weight: 700;
+}
+
+.social-proof i {
+    color: var(--secondary-color);
+    font-size: 1.2rem;
+}
+
+/* Coluna do Formulário (Direita) */
+.right-column {
+    flex-basis: 400px; /* Largura fixa para o formulário */
+    max-width: 400px;
+}
+
+.form-card {
+    background-color: var(--text-light);
+    color: var(--text-dark);
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+    text-align: center;
+}
+
+.form-card h3 {
+    font-family: var(--font-heading);
+    font-size: 1.8rem;
+    color: var(--primary-color);
+    margin-bottom: 10px;
+}
+
+.form-card p {
+    margin-bottom: 25px;
+}
+
+#lead-form input {
+    width: 100%;
+    padding: 15px;
+    margin-bottom: 15px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font-size: 1rem;
+}
+
+.cta-submit-btn {
+    width: 100%;
+    background-color: var(--secondary-color);
+    color: var(--text-dark);
+    font-weight: 700;
+    padding: 15px;
+    border: none;
+    border-radius: 5px;
+    font-size: 1.1rem;
+    cursor: pointer;
+    transition: background-color 0.3s, transform 0.3s;
+}
+
+.cta-submit-btn:hover {
+    background-color: #ffda62;
+    transform: translateY(-2px);
+}
+
+.privacy-note {
+    font-size: 0.9rem;
+    color: #666;
+    margin-top: 15px;
+}
+
+.privacy-note i {
+    color: var(--primary-color);
+}
+
+/* --- SEÇÃO TESTEMUNHOS (PROVA SOCIAL) --- */
+.testimonials-section {
+    padding: 80px 20px;
+    background-color: var(--text-light); /* Fundo branco */
+    text-align: center;
+}
+
+.testimonials-title {
+    font-family: var(--font-heading);
+    font-size: clamp(1.8rem, 4vw, 2.5rem);
+    color: var(--text-dark);
+    margin-bottom: 50px;
+}
+
+.testimonials-container {
+    display: flex;
+    justify-content: center;
+    max-width: 1200px;
+    margin: 0 auto;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.testimonial-card {
+    background-color: var(--bg-gray);
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+    flex: 1;
+    min-width: 280px;
+    max-width: 380px;
+    text-align: left;
+}
+
+.quote-icon {
+    font-size: 1.5rem;
+    color: var(--secondary-color);
+    margin-bottom: 15px;
+}
+
+.testimonial-text {
+    font-style: italic;
+    margin-bottom: 15px;
+    color: #555;
+}
+
+.testimonial-author {
+    font-weight: 700;
+    color: var(--text-dark);
+    text-align: right;
+    display: block;
+}
+
+/* --- SEÇÃO DE REFORÇO DE VALOR / BENEFÍCIOS --- */
+.value-section {
+    padding: 60px 20px;
+    background-color: var(--bg-gray); 
+    color: var(--text-dark);
+}
+
+.value-title {
+    font-family: var(--font-heading);
+    font-size: clamp(2rem, 4vw, 2.5rem);
+    text-align: center;
+    margin-bottom: 40px;
+    color: var(--primary-color);
+}
+
+.value-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    max-width: 1000px;
+    margin: 0 auto;
+    gap: 10px;
+}
+
+.value-item {
+    text-align: center;
+    padding: 20px;
+}
+
+.value-icon {
+    font-size: 2.5rem;
+    color: var(--secondary-color);
+    margin-bottom: 15px;
+}
+
+.value-item h4 {
+    font-size: 1.2rem;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+.value-section .back-to-top-link {
+    text-align: center;
+    display: inline-block;
+    margin-top: 40px;
+    color: var(--primary-color);
+    text-decoration: none;
+    font-weight: 600;
+    transition: color 0.3s;
+}
+
+/* --- SEÇÃO FINAL CTA --- */
+.final-cta-section {
+    background-color: var(--primary-color); /* Fundo Azul */
+    color: var(--text-light);
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.final-cta-title {
+    font-family: var(--font-heading);
+    font-size: clamp(2rem, 5vw, 3rem);
+    margin-bottom: 30px;
+}
+
+/* --- ESTILO BASE DO CTA PRINCIPAL (Garantir Cores) --- */
+.cta-primary {
+    display: inline-block;
+    /* Usa a cor de destaque (Amarelo) */
+    background-color: var(--secondary-color); 
+    color: var(--text-dark); /* Texto escuro sobre o amarelo */
+    font-weight: 700;
+    font-size: 1.1rem;
+    padding: 1rem 2.5rem;
+    border-radius: 5px;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+.cta-primary:hover {
+    background-color: #ffda62;
+    transform: translateY(-2px);
+}
+
+
+/* --- SEÇÃO FINAL CTA (Aplicação do Estilo) --- */
+.final-cta-section {
+    background-color: var(--primary-color); 
+    color: var(--text-light);
+    padding: 60px 20px;
+    text-align: center;
+}
+
+/* Tamanho e Padding do Botão Final */
+.cta-final-btn {
+    /* Corrigido: Estilos de tamanho e forma */
+    padding: 1.2rem 3.5rem;
+    font-size: 1.2rem;
+    border-radius: 50px; /* Deixa o botão redondo/pill */
+    
+    /* NOVO: Sobrescreve a cor do texto para melhor leitura no botão final */
+    color: var(--text-dark) !important;
+}
+
+/* --- RODAPÉ --- */
+.main-footer {
+    background-color: var(--text-dark); /* Fundo Preto para Legal */
+    color: #bbb;
+    padding: 20px;
+    font-size: 0.8rem;
+    text-align: center;
+}
+
+.footer-links {
+    margin-bottom: 10px;
+}
+
+.footer-links a {
+    color: #bbb;
+    text-decoration: none;
+    margin: 0 10px;
+}
+
+/* Responsividade para Testemunhos */
+@media (max-width: 900px) {
+    .testimonials-container {
+        flex-direction: column;
+        align-items: center;
+    }
+}
+
+/* --- RESPONSIVIDADE --- */
+@media (max-width: 900px) {
+    .lead-section {
+        padding: 40px 20px;
+    }
+    
+    .content-container {
+        flex-direction: column; /* Empilha as colunas no mobile */
+    }
+    
+    .left-column {
+        text-align: center;
+        padding: 0;
+    }
+    
+    .benefit-list {
+        text-align: center;
+        padding-left: 0;
+    }
+    
+    .right-column {
+        max-width: 100%;
+        flex-basis: auto;
+    }
+}
